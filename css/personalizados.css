@@ -1,0 +1,286 @@
+/*
+  ===================================================================
+  MARVEL-COMBINED.CSS - Junção completa de style.css e estilos da Marvel
+  ===================================================================
+*/
+
+/* Variáveis de Cores (Cores baseadas no Lilla Premium) */
+:root {
+    --primary-color: #B19CD9; /* Lilás (Substituiu o Azul/Ciano) */
+    --secondary-color: #ff69b4; /* Rosa (usado no CTA do carrossel) */
+    --text-dark: #333;
+    --text-light: #fff;
+    --bg-white: #fff;
+    --bg-light-yellow: #fff5e6; /* Linha de separação */
+    --bg-carousel: #f7f3ed; /* Cor de fundo creme para o carrossel (Brandlyft) */
+}
+
+/* --- ESTILOS GLOBAIS E RESET --- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: var(--bg-white);
+    color: var(--text-dark);
+}
+
+main {
+    min-height: 80vh;
+}
+
+
+/* --- Cabeçalho e Navegação (Padrão) --- */
+.header {
+    width: 100%;
+}
+
+.main-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    background-color: var(--bg-white);
+    border-bottom: 2px solid var(--bg-light-yellow);
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--primary-color); /* Lilás */
+}
+
+.logo a {
+    text-decoration: none; /* Isso remove o sublinhado */
+    color: var(--primary-color); /* Garante que a cor seja a do seu tema (Lilás) */
+    /* Você pode precisar adicionar font-size e font-weight aqui se o .logo não aplicar */
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: var(--text-dark);
+    margin: 0 15px;
+    font-weight: 500;
+}
+
+.nav-icons i {
+    margin-left: 20px;
+    cursor: pointer;
+}
+
+
+
+/* --- Seção de Produtos (Grid Padrão) --- */
+.category-products {
+    padding: 40px 5%;
+    background-color: #ffffff;  
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.product-card {
+    background-color: var(--bg-white);
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.product-card img {
+    max-width: 100%; 
+    height: 200px; 
+    object-fit: cover; 
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+
+.product-price {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #d6c45d;   
+    margin-bottom: 15px;
+}
+
+/* ESTILO PADRÃO DO BOTÃO (LILÁS) - Será SOBRESCRITO abaixo */
+.product-card button {
+    background-color: #d6c45d;  
+    color: var(--text-light);
+    border: none;
+    padding: 10px 0;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.product-card button:hover {
+    background-color:#d6c45d;  
+}
+
+
+/* --- Rodapé (Fundo Bege, Letras Escuras) --- */
+.footer {
+    background-color: var(--bg-carousel); 
+    color: var(--text-dark); 
+    padding: 30px 5% 0; 
+    font-size: 0.9rem;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-bottom: 30px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1); 
+}
+
+.footer-section {
+    flex: 1;
+    padding: 0 20px;
+    min-width: 200px;
+}
+
+.footer-section h3 {
+    color: var(--primary-color); 
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
+.footer-section p {
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-section ul li a {
+    color: var(--text-dark);
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-section ul li a:hover {
+    color: var(--secondary-color); 
+}
+
+.socials a {
+    color: var(--text-dark); 
+    font-size: 1.2rem;
+    margin-right: 15px;
+    transition: color 0.3s;
+}
+
+.socials a:hover {
+    color: var(--secondary-color); 
+}
+
+.footer-section .fa-phone, 
+.footer-section .fa-envelope,
+.footer-section .fa-map-marker-alt {
+    color: var(--primary-color);
+    margin-right: 8px;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding: 15px 0;
+    font-size: 0.8rem;
+    color: rgba(0, 0, 0, 0.6); 
+}
+
+
+/* ================================================= */
+/* --- ESTILOS ESPECÍFICOS DA PÁGINA MARVEL (SOBRESCRITA) --- */
+/* ================================================= */
+
+/* Banner da Categoria Marvel */
+.category-hero {
+    padding: 80px 5%;
+    color: var(--text-light);
+    text-align: center;
+    background-size: cover;
+    background-position: center;
+    min-height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.custom-bg {
+    background-color: #3d7c57;   
+    background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)); 
+}
+
+.category-hero h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+    color: #fff; 
+    border-bottom: 3px solid #d6c45d;    /* Sublinhado Vermelho Marvel */
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+.category-hero p {
+    font-size: 1.1rem;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Barra de Filtros */
+.filters-bar {
+    padding: 15px 5%;
+    background-color: var(--bg-white);
+    border-bottom: 1px solid #ddd;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-weight: bold;
+}
+
+.filter-btn {
+    background-color: var(--bg-white);
+    color: var(--primary-color);
+    border: 1px solid var(--primary-color);
+    padding: 8px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.filter-btn:hover {
+    background-color: var(--primary-color);
+    color: var(--text-light);
+}
+
+/* SOBRESCRITA: Botão do Card de Produto para Cor Marvel (Vermelho) */
+.product-card button {
+    background-color: #d6c45d;  
+    color: #010101; 
+}
+
+.product-card button:hover {
+    background-color: #d6c45d;   
+}
